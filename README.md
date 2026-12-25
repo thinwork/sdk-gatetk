@@ -1,3 +1,24 @@
+# sdk-gatetk
+
+## Objetivo
+SDK público do GateTK: clientes, exemplos e documentação para integração com o GateTK.
+
+## Imagem
+`ghcr.io/thinwork/sdk-gatetk`
+
+## Visibilidade
+Público
+
+## Diretório local
+`C:\ZZ-DevThinwork\DEV\sdk\sdk-gatetk`
+
+---
+Thinwork — devthinwork
+
+> Conteúdo migrado de `thinwork/gatetk_sdk`.
+
+---
+
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="docs/img/gatetk-logo-dark.svg">
